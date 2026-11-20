@@ -1,5 +1,9 @@
 {
-    "battery": {
+    # ============================================================================
+    # Power module configuration
+    # Manages battery power profiles and idle inhibition for power management.
+    # ============================================================================
+    "battery":
         "states": {
             "warning": 30,
             "critical": 15,

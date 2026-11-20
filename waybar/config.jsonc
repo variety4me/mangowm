@@ -1,4 +1,8 @@
 {
+    # ============================================================================
+    # Waybar main configuration
+    # Controls the system monitor bar: position, modules, spacing, and reload behavior.
+    # ============================================================================
     "layer": "top",
     "position": "top",
     "spacing": 0,

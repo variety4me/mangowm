@@ -1,5 +1,9 @@
 {
-    "niri/window": {
+    # ============================================================================
+    # Niri module configuration
+    # Displays window management info (window title, workspace) from niri.
+    # ============================================================================
+    "niri/window":
         "format": "{title}",
         "icon": false,
         "max-length": 50,

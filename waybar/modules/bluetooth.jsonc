@@ -1,4 +1,8 @@
 {
+    # ============================================================================
+    # Bluetooth module configuration
+    # Displays Bluetooth device status (connected, disconnected, disabled).
+    # ============================================================================
     "bluetooth": {
         "format": "",
         "format-connected": "󰂱",

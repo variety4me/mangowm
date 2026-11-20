@@ -1,4 +1,8 @@
 {
+    # ============================================================================
+    # Battery module configuration
+    # Monitors battery level, charging state, and triggers notifications.
+    # ============================================================================
     "battery": {
         "interval": 60,
         "states": {

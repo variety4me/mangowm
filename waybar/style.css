@@ -1,5 +1,10 @@
 @import "clrz.css";
 
+# ============================================================================
+# Waybar stylesheet
+# Defines the visual appearance of the system monitor bar (colors, fonts,
+# spacing, and element styling).
+# ============================================================================
 @define-color text @text;
 @define-color accent @accent;
 
@@ -69,7 +74,7 @@ tooltip label {
     min-height: 0.5rem;
     min-width: 0.5rem;
     transition: all 0.4s ease-in-out;
-}
+
 
 #workspaces button.active {
     all: unset;

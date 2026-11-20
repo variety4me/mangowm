@@ -1,5 +1,9 @@
 {
-    "cpu": {
+    # ============================================================================
+    # System module configuration
+    # Displays CPU, memory, disk, temperature, and tray status.
+    # ============================================================================
+    "cpu":
         "format": " {avg_frequency}GHz",
         "tooltip": true,
         "tooltip-format": "CPU: Usage {usage:>2}% / Frquency {avg_frequency}GHz",

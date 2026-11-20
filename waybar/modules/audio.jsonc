@@ -1,4 +1,8 @@
 {
+    # ============================================================================
+    # Audio module configuration
+    # Displays volume, mute state, and source selection for audio devices.
+    # ============================================================================
     "wireplumber": {
         "format": "{icon} {volume}%",
         "format-muted": "󰝟",

@@ -1,5 +1,9 @@
 {
-    "tray": {
+    # ============================================================================
+    # Tray module configuration
+    # Controls the tray icon size and spacing for Waybar's system tray.
+    # ============================================================================
+    "tray":
         "icon-size": 16,
         "spacing": 5,
     },
