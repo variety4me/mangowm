@@ -2,7 +2,7 @@
 
 Dotfiles for MangoWM, Waybar, and Kitty.
 
-![Screenshot](assets/screenshot.png)
+![Screenshot](showcase/image.png)
 
 ## Project Structure
 
@@ -49,7 +49,7 @@ The repo bundles configs for three tools.
 MangoWM is the tiling window manager. Its settings live in `mango/cfg/` and use TOML files.
 Waybar handles the status bar. You'll find the main config, CSS styles, and individual module definitions inside `waybar/`.
 Kitty is the terminal emulator. Both its base config and the clipboard integration sit in `kitty/`.
-Wallpaper can be found in the assets folder `pune-university-kanagawa-3840x2160.png`
+Wallpaper can be found in the showcase folder `pune-university-kanagawa-3840x2160.png`
 
 ## Usage
 
