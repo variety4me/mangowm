@@ -1,0 +1,12 @@
+{
+    "niri/window": {
+        "format": "{title}",
+        "icon": false,
+        "max-length": 50,
+        "tooltip": false,
+    },
+    "niri/workspaces": {
+        "format": "{icon}",
+        "tooltip": false,
+    },
+}

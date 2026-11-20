@@ -1,0 +1,13 @@
+{
+    "network": {
+        "format": "",
+        "on-click": "nmrs",
+        "format-ethernet": "",
+        "format-wifi": "{icon} {signalStrength}%",
+        "format-disconnected": "󰤭",
+        "format-icons": ["󰤟", "󰤢", "󰤥", "󰤨"],
+        "tooltip-format-wifi": "{essid}: ({signalStrength}%)",
+        "tooltip-format-ethernet": "{ifname}",
+        "tooltip-format-disconnected": "Disconnected",
+    },
+}

@@ -1,0 +1,12 @@
+{
+    "custom/power": {
+        "format": "󱍷",
+        "tooltip": false,
+        "on-click": "~/.config/rofi/powermenu.sh",
+    },
+    "custom/apps": {
+        "format": "󰣇",
+        "tooltip": false,
+        "on-click": "rofi -show run",
+    },
+}

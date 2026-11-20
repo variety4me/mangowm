@@ -1,0 +1,47 @@
+{
+    "wireplumber": {
+        "format": "{icon} {volume}%",
+        "format-muted": "󰝟",
+        "format-icons": ["󰕿", "󰖀", "󰕾"],
+        "on-click": "pwvucontrol",
+        "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "max-volume": 150,
+        "scroll-step": 2,
+        "tooltip-format": "{icon} {volume}%",
+    },
+    "wireplumber#source": {
+        "node-type": "Audio/Source",
+        "format": "{volume}% ",
+        "format-muted": "",
+        "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle",
+        "scroll-step": 5,
+        "on-click": "pavucontrol",
+    },
+
+    "pulseaudio#source": {
+        "format": "{icon} {volume}%",
+        "format-muted": "󰝟",
+        "tooltip": true,
+        "tooltip-format": "Volume: {volume}%",
+        "format-icons": {
+            "headphone": "",
+            "default": ["󰕿", "󰖀", "󰕾"],
+        },
+        "scroll-step": 5,
+        "on-click": "pavucontrol",
+    },
+    "pulseaudio/slider": {
+        "min": 0,
+        "max": 100,
+        "orientation": "horizontal",
+    },
+    "group/audio-slider": {
+        "orientation": "inherit",
+        "drawer": {
+            "transition-duration": 300,
+            "children-class": "not-power",
+            "transition-left-to-right": true,
+        },
+        "modules": ["wireplumber", "pulseaudio/slider"],
+    },
+}

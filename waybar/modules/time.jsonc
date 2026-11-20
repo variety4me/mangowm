@@ -1,0 +1,42 @@
+{
+    "clock": {
+        "format": " {:%b %d %I:%M}",
+        "format-alt": "{:%A, %B %d, %Y (%R)} 󰃰 ",
+        "tooltip-format": "<tt><small>{calendar}</small></tt>",
+        "calendar": {
+            "mode": "month",
+            "mode-mon-col": 3,
+            "weeks-pos": "right",
+            "first-day-of-week": 1,
+            "on-scroll": 1,
+            "on-click-right": "mode",
+            "format": {
+                "months": "<b>{}</b>",
+                "days": "{}",
+                "weeks": "<b>W{}</b>",
+                "weekdays": "<b>{}</b>",
+                "today": "<b><u>{}</u></b>",
+            },
+        },
+    },
+    "clock#plain": {
+        "format": "{:%b %d %I:%M}",
+        "format-alt": "{:%A, %B %d, %Y (%R)}",
+        "tooltip-format": "<tt><small>{calendar}</small></tt>",
+        "calendar": {
+            "mode": "month",
+            "mode-mon-col": 3,
+            "weeks-pos": "right",
+            "first-day-of-week": 1,
+            "on-scroll": 1,
+            "on-click-right": "mode",
+            "format": {
+                "months": "<b>{}</b>",
+                "days": "{}",
+                "weeks": "<b>W{}</b>",
+                "weekdays": "<b>{}</b>",
+                "today": "<b><u>{}</u></b>",
+            },
+        },
+    },
+}

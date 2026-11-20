@@ -1,0 +1,63 @@
+{
+    "battery": {
+        "states": {
+            "warning": 30,
+            "critical": 15,
+        },
+        "format": "{icon} {capacity}%",
+        "format-charging": "{icon} {capacity}%  {time}",
+        "format-plugged": "{icon} {capacity}% ",
+        "format-full": "{icon}",
+        "format-warning": "󰁺 CHARGE",
+        "format-critical": "󱉞 CHARGE NOW",
+        "format-icons": {
+            "default": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+            "charging": ["󰢟", "󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"],
+        },
+        "tooltip-format": "{}",
+    },
+    "battery#icon": {
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon}",
+        "format-charging": "{icon}",
+        "format-plugged": "{icon}",
+        "format-full": "{icon}",
+        "format-icons": {
+            "default": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+            "charging": ["󰢟", "󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"],
+        },
+        // "format-icons": ["", "", "", "", ""],
+        "tooltip-format": "{}"
+    },
+    "idle_inhibitor": {
+        "format": "{icon}",
+        "format-icons": {
+            "activated": "",
+            "deactivated": "",
+        },
+    },
+    "power-profiles-daemon": {
+        "format": "{icon}",
+        "tooltip": true,
+        "format-icons": {
+            "performance": "",
+            "balanced": "",
+            "power-saver": "󰌪",
+        },
+    },
+}
+// CSS selectors
+// #battery
+// #battery.<status> > > · > > <status> is the value of /sys/class/power_supply/<bat>/status in lowercase.
+// #battery.<state> > > · > > <state> can be defined in the config. For more information see states.
+// #battery.<status>.<state> > > · > > Combination of both <status> and <state>.
+// #inhibitor
+// #inhibitor.activated
+// #inhibitor.deactivated
+// #power-profiles-daemon
+// #power-profiles-daemon.performance Applied when the performance profile is active.
+// #power-profiles-daemon.balanced Applied when the balanced profile is active.
+// #power-profiles-daemon.power-saver Applied when the power-saver profile is active.

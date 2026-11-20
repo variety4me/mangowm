@@ -1,0 +1,69 @@
+{
+    "cpu": {
+        "format": " {avg_frequency}GHz",
+        "tooltip": true,
+        "tooltip-format": "CPU: Usage {usage:>2}% / Frquency {avg_frequency}GHz",
+        "on-click": "kitty --class KittyFloat btop",
+        "interval": 4,
+    },
+    "memory": {
+        "format": " {used:0.1f}G",
+        "tooltip": true,
+        "tooltip-format": "RAM: Used {used:0.1f}G / Free {total:0.1f}G",
+        "on-click": "kitty --class KittyFloat btop",
+        "interval": 4,
+    },
+    "disk": {
+        "interval": 30,
+        "unit": "GB",
+        "format": "󰋊 {specific_used:0.2f}G",
+        "path": "/",
+        "tooltip": true,
+        "on-click": "kitty --class KittyFloat btop",
+        "tooltip-format": "Root: Used {specific_used:0.2f}G / free {specific_free:0.2f}G",
+    },
+    "temperature": {
+        "format": "󰔏 {temperatureC}°C",
+        "on-click": "kitty --class KittyFloat btop",
+        "tooltip-format": "Temp: {temperatureC}°C",
+    },
+    "tray": {
+        "format": "{icon}",
+        "tooltip": true,
+        "icon-size": 18,
+        "spacing": 0,
+    },
+    "custom/sys-trigger": {
+        "format": " system ",
+        "tooltip": false,
+    },
+
+    "group/sys-short": {
+        "orientation": "inherit",
+        "modules": ["cpu", "memory"],
+    },
+    "group/sys-mid": {
+        "orientation": "inherit",
+        "modules": ["cpu", "memory", "temperature"],
+    },
+    "group/sys-long": {
+        "orientation": "inherit",
+        "modules": ["cpu", "memory", "temperature", "disk"],
+    },
+    "group/sys-slider": {
+        "orientation": "inherit",
+        "drawer": {
+            "transition-duration": 300,
+            "children-class": "not-power",
+            "click-to-reveal": true,
+            "transition-left-to-right": true,
+        },
+        "modules": [
+            "custom/sys-trigger",
+            "cpu",
+            "memory",
+            "temperature",
+            "disk",
+        ],
+    },
+}

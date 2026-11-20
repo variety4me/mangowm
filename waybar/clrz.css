@@ -1,0 +1,23 @@
+/*
+Base16 Kanagawa theme
+by Originally by rebelot(https://github.com/rebelot), ported by montdor (https://github.com/montdor)
+*/
+
+@define-color background #1F1F28;
+@define-color black #2A2A37;
+@define-color gray #223249;
+@define-color disabled #727169;
+@define-color dimmed #C8C093;
+@define-color foreground #DCD7BA;
+@define-color foreground-light #938AA9;
+@define-color white #363646;
+
+@define-color red #C34043;
+@define-color orange #FFA066;
+@define-color yellow #DCA561;
+@define-color green #98BB6C;
+@define-color cyan #7FB4CA;
+@define-color blue #7E9CD8;
+@define-color purple #957FB8;
+@define-color brown #D27E99;
+

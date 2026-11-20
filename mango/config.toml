@@ -1,0 +1,17 @@
+# ============================================================================
+# Mango dotfiles config — split into per-section TOML files
+# ============================================================================
+# Each file in cfg/ is included below. Order matters.
+# ============================================================================
+
+source = [
+    "./cfg/main.toml",
+    "./cfg/input.conf",
+    "./cfg/anim.toml",
+    "./cfg/clrz.toml",
+    "./cfg/bind.toml",
+    "./cfg/layout.toml",
+    "./cfg/rules.toml",
+    "./cfg/monitor.toml",
+    "./cfg/start.toml",
+]

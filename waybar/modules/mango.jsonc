@@ -1,0 +1,38 @@
+{
+    "mango/workspaces": {
+        "format": "{index}",
+        "on-click": "activate",
+        "on-click-right": "toggle",
+        "hide-empty": false,
+        "current-only": false,
+        "overview-label": "OVERVIEW"
+    },
+    "mango/keymode": {
+       	"format": "{}",
+       	// "format-default": " Default",
+        // "format-test": " Test",
+    },
+    "mango/window": {
+        "format": "{}",
+        " icon-size": 20
+    },
+    "mango/layout": {
+        "format": "{}",
+        "format-S": "SCROLL",
+        "format-VS": "VERT SCROLL",
+        "format-T": "TILE"
+        // "format": "{}",
+        // "format-S": "Scroller",
+        // "format-VS": "Vertical",
+        // "format-T": "Tile",
+    },
+    "mango/language": {
+        "format": "{short}",
+    },
+}
+#workspaces button
+#workspaces button.active – the workspace is active (visible) on its output.
+#workspaces button.urgent – the workspace has at least one urgent window.
+#workspaces button.empty – the workspace contains no clients.
+#workspaces button.current_output – the workspace belongs to the output where the bar is shown.
+#workspaces button.overview – the overview button (visible in overview mode)..RE

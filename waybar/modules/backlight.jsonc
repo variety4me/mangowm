@@ -1,0 +1,28 @@
+{
+    "backlight": {
+        "device": "intel_backlight",
+        "format": " {icon} {percent}%",
+        "format-icons": ["", "", "", "", "", "", "", "", ""],
+    },
+    "backlight#keyboard": {
+        "device": "kbd_backlight",
+        "format": "{icon}%",
+        "format-icons": [""],
+        "on-scroll-up": "brightnessctl -d asus::kbd_backlight set 1%+",
+        "on-scroll-down": "brightnessctl -d asus::kbd_backlight set 1%-",
+    },
+    "backlight/slider": {
+        "min": 0,
+        "max": 100,
+        "orientation": "horizontal",
+    },
+    "group/backlight-slider": {
+        "orientation": "inherit",
+        "drawer": {
+            "transition-duration": 300,
+            "children-class": "not-power",
+            "transition-left-to-right": true,
+        },
+        "modules": ["backlight", "backlight/slider"],
+    },
+}

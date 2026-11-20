@@ -1,0 +1,56 @@
+# ============================================================================
+# Mango dotfiles config — rules (tag_rule, window_rule, layer_rule)
+# ============================================================================
+
+[[rule.tag_rule]]
+id = 1
+layout_name = "scroller"
+
+[[rule.tag_rule]]
+id = 2
+layout_name = "scroller"
+
+[[rule.tag_rule]]
+id = 3
+layout_name = "scroller"
+
+[[rule.window_rule]]
+app_id = "dev.zed.Zed"
+scroller_proportion = 0.99
+
+[[rule.window_rule]]
+app_id = "com.rtosta.zapzap"
+scroller_proportion = 0.99
+
+[[rule.window_rule]]
+app_id = "helium"
+scroller_proportion = 0.99
+
+[[rule.window_rule]]
+app_id = "signal"
+scroller_proportion = 0.99
+
+[[rule.window_rule]]
+app_id = "vesktop"
+scroller_proportion = 0.99
+
+[[rule.window_rule]]
+app_id = "com.saivert.pwvucontrol"
+is_floating = 1
+
+[[rule.window_rule]]
+app_id = "nmrs"
+is_floating = 1
+
+[[rule.layer_rule]]
+layer_name = "selection"
+no_animation = 1
+
+[[rule.layer_rule]]
+animation_type_open = "slide"
+no_shadow = true
+layer_name = "rofi"
+
+[[rule.layer_rule]]
+layer_name = "swaync"
+shield_when_capture = true
