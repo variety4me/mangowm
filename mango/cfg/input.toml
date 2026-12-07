@@ -1,6 +1,7 @@
 # ============================================================================
-# Mango dotfiles config — keyboard, trackpad, mouse
+# Mango dotfiles config — inputs
 # ============================================================================
+
 # keyboard
 repeat_rate = 40
 repeat_delay = 300

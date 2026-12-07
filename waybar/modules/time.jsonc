@@ -1,9 +1,5 @@
 {
-    # ============================================================================
-    # Time module configuration
-    # Displays the system clock with calendar support.
-    # ============================================================================
-    "clock":
+    "clock": {
         "format": " {:%b %d %I:%M}",
         "format-alt": "{:%A, %B %d, %Y (%R)} 󰃰 ",
         "tooltip-format": "<tt><small>{calendar}</small></tt>",
@@ -24,7 +20,7 @@
         },
     },
     "clock#plain": {
-        "format": "{:%b %d %I:%M}",
+        "format": "{:%a %d %b  %I:%M%p}",
         "format-alt": "{:%A, %B %d, %Y (%R)}",
         "tooltip-format": "<tt><small>{calendar}</small></tt>",
         "calendar": {

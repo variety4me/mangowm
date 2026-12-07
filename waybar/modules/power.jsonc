@@ -1,9 +1,5 @@
 {
-    # ============================================================================
-    # Power module configuration
-    # Manages battery power profiles and idle inhibition for power management.
-    # ============================================================================
-    "battery":
+    "battery": {
         "states": {
             "warning": 30,
             "critical": 15,
@@ -35,6 +31,27 @@
         },
         // "format-icons": ["", "", "", "", ""],
         "tooltip-format": "{}"
+    },
+    "battery#horizontal": {
+      "states": {
+        // "good": 95,
+        "warning": 30,
+        "critical": 15
+      },
+      "format": "{capacity}% {icon}",
+      "format-full": "{capacity}% {icon}",
+      "format-charging": "{capacity}% ",
+      "format-plugged": "{capacity}% ",
+      "format-alt": "{time} {icon}",
+      // "format-good": "", // An empty format will hide the module
+      // "format-full": "",
+      "format-icons": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
     },
     "idle_inhibitor": {
         "format": "{icon}",

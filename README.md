@@ -8,48 +8,55 @@ Dotfiles for MangoWM, Waybar, and Kitty.
 
 ```
 mango/
-├── config.toml              # MangoWM main configuration
+├── config.toml             # MangoWM main configuration
 ├── cfg/
-│   ├── anim.toml           # Animation settings
-│   ├── layout.toml         # Layout definitions
-│   ├── rules.toml          # Rule-based behavior
-│   ├── clrz.toml           # Clrz (clipboard) configuration
-│   ├── input.conf          # Input handling
+│   ├── anim.toml           # Animation
 │   ├── bind.toml           # Key bindings
-│   ├── start.toml          # Startup options
+│   ├── clrz.toml           # Theme file
+│   ├── input.toml          # Input handling
+│   ├── layout.toml         # Layout definitions
+│   ├── main.toml           # Main config entry point
 │   ├── monitor.toml        # Monitor settings
-│   └── main.toml           # Main config entry point
+│   ├── rules.toml          # Rule-based behavior
+│   └── start.toml          # Startup options
 ├── scripts/
 │   └── screenshot.sh       # Screenshot helper script
 waybar/
 ├── config.jsonc            # Waybar configuration
+├── clrz.css                # Theme for Waybar
 ├── style.css               # Waybar stylesheet
 ├── scripts/
 │   └── toggle.sh           # Waybar toggle script
 ├── modules/
-│   ├── launcher.jsonc     # Launcher module
-│   ├── niri.jsonc         # Niri (notifications) module
-│   ├── mango.jsonc        # MangoWM integration module
-│   ├── backlight.jsonc    # Backlight control
-│   ├── battery.jsonc      # Battery status
-│   ├── tray.jsonc         # Tray icon
-│   ├── power.jsonc        # Power management
-│   ├── bluetooth.jsonc    # Bluetooth status
-│   ├── audio.jsonc        # Audio controls
-│   ├── time.jsonc         # Clock display
-│   └── network.jsonc      # Network status
-kitty/
-├── kitty.conf              # Kitty terminal configuration
-└── clrz.conf               # Clrz (clipboard) integration for Kitty
+│   ├── audio.jsonc         # Audio controls
+│   ├── backlight.jsonc     # Backlight control
+│   ├── bluetooth.jsonc     # Bluetooth status
+│   ├── mango.jsonc         # MangoWM integration module
+│   ├── network.jsonc       # Network status
+│   ├── power.jsonc         # Power management
+│   ├── time.jsonc          # Clock display
+│   └── tray.jsonc          # Tray icon (not used)
+fnott/
+│   └── fnott.ini           # Fnott (notification) configuration
+foot/
+│   ├── foot.ini            # Foot terminal configuration
+│   └── clrz.ini            # theme file for foot
+fuzzel/
+│   ├── fuzzel.ini          # Fuzzel configuration
+│   ├── clrz.ini            # Theme file for fuzzel
+│   ├── mango.sh            # Mango window switcher (SUPER+W)
+│   └── powermenu.sh        # Lock/Logout/Reboot/Shutdown (SUPER+Q)
 ```
 
 ## What's Included
 
-The repo bundles configs for three tools.
+The repo bundles configs for five tools.
 MangoWM is the tiling window manager. Its settings live in `mango/cfg/` and use TOML files.
 Waybar handles the status bar. You'll find the main config, CSS styles, and individual module definitions inside `waybar/`.
-Kitty is the terminal emulator. Both its base config and the clipboard integration sit in `kitty/`.
-Wallpaper can be found in the showcase folder `pune-university-kanagawa-3840x2160.png`
+Foot is the terminal emulator. Both its base config and the theme file sit in `foot/`.
+Fuzzel is a launcher like dmenu or rofi. Both config and theme files along with a couple of scripts are in `fuzzel/`
+Fnott is a notification app like dunst/mako. Config file is in `fnott/`.
+Wallpapers can be found in the wallpapers folder. Used in the screenshots is `wallpapers/nature/mojave_minimal.png`
 
 ## Usage
 
@@ -57,7 +64,9 @@ Copy the files into your XDG directories:
 
 - `mango/` → `~/.config/mangowm/`
 - `waybar/` → `~/.config/waybar/`
-- `kitty/` → `~/.config/kitty/`
+- `foot/` → `~/.config/foot/`
+- `fuzzel/` → `~/.config/fuzzel/`
+- `fnott/` → `~/.config/fnott/`
   Restart each program to apply the changes.
 
 ## License

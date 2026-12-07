@@ -8,7 +8,7 @@
 set -uo pipefail
 [[ "${DEBUG:-}" == "true" ]] && set -x
 
-readonly SCREENSHOTS_DIR="${HOME}/pictures/screenshots"
+readonly SCREENSHOTS_DIR="${HOME}/Pictures/screenshots"
 
 _output_file() {
     mkdir -p "$SCREENSHOTS_DIR"

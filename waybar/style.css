@@ -1,85 +1,121 @@
+/* ==================== GLOBAL ==================== */
 @import "clrz.css";
 
-# ============================================================================
-# Waybar stylesheet
-# Defines the visual appearance of the system monitor bar (colors, fonts,
-# spacing, and element styling).
-# ============================================================================
-@define-color text @text;
-@define-color accent @accent;
-
 * {
-    border: none;
-    border-radius: 0;
+    font-family: "CommitMono Nerd Font Propo";
+    font-size: 16px;
     min-height: 0;
-    font-family: "Maple Mono Normal NL NF";
-    font-size: 18px;
-    font-weight: 700;
 }
 
+/* ==================== BAR ==================== */
 window#waybar {
     background: @background;
-    color: @text;
 }
 
-tooltip,
-menu {
-    background: @background;
-    border: 1px solid @dimmed;
-}
-
-tooltip label {
-    padding: 11px;
-}
-
-#window {
-    margin: 0 10px;
-}
-
+/* ==================== MODULE BASE ==================== */
 .module {
-    padding: 0 22px;
-    margin: 3px 5px;
+    margin: 0;
+    padding: 6px 14px;
 }
 
-#clock {
-    /*background: @green;*/
-    color: @accent;
-}
+/* ==================== WORKSPACES ==================== */
 
-#network.disconnected,
-#battery.warning,
-#temperature.warning {
-    color: @accent;
-}
-
-#pulseaudio.muted {
-    color: @dimmed;
-}
-
-#battery.critical,
-#temperature.critical,
-#workspaces button.urgent {
-    color: @red;
-}
-
-#workspaces label {
-    font-size: 0px;
+#workspaces {
+    background: transparent;
+    padding: 0;
 }
 
 #workspaces button {
-    all: unset;
-    background: @text;
-    border-radius: 1rem;
-    margin: 12px 4px;
-    min-height: 0.5rem;
-    min-width: 0.5rem;
-    transition: all 0.4s ease-in-out;
+    all: initial;
+	min-width: 0;
+	box-shadow: inset 0 -3px transparent;
+	background: transparent;
+    padding: 2px 10px;
+    border-radius: 0;
+    color: @dimmed;
+    font-weight: 700;
+}
 
+#workspaces button.active,
+#workspaces button:hover {
+    background: @black;
+    color: @orange;
+    font-weight: 700;
+}
 
-#workspaces button.active {
-    all: unset;
-    background: @accent;
-    border-radius: 1rem;
-    margin: 12px 4px;
-    min-width: 3.5rem;
+/* ==================== CLOCK ==================== */
+#clock {
+    background: @black;
+    color: @orange;
+}
+
+/* ==================== BATTERY ==================== */
+#battery {
+    color: @green;
+}
+
+#battery.charging,
+#battery.plugged {
+    background-color: @gray;
+    color: @green;
+}
+
+#battery.critical:not(.charging) {
+    background-color: @blue;
+    color: @background;
+    animation-name: blink;
+    animation-duration: 0.8s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+/* ==================== BACKLIGHT ==================== */
+#backlight {
+    color: @yellow;
+}
+
+/* ==================== NETWORK ==================== */
+#network {
+    color: @green;
+}
+
+#network.disconnected {
+    background-color: @blue;
+    color: @background;
+}
+
+/* ==================== AUDIO ==================== */
+#pulseaudio {
+    color: @purple;
+}
+
+#pulseaudio.muted {
+    color: @gray;
+}
+
+#wireplumber {
+    color: @purple;
+}
+
+/* ==================== BLUETOOTH ==================== */
+#bluetooth {
+    color: @cyan;
+}
+
+#bluetooth.connected {
+    color: @cyan;
+}
+
+/* ==================== LAYOUT ==================== */
+#layout {
+    color: @green;
+}
+
+/* ==================== BLINK ==================== */
+@keyframes blink {
+    to {
+        background-color: @gray;
+        color: @red;
+    }
 }

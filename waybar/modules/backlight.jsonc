@@ -1,8 +1,4 @@
 {
-    # ============================================================================
-    # Backlight module configuration
-    # Controls keyboard-controlled screen brightness via backlight devices.
-    # ============================================================================
     "backlight": {
         "device": "intel_backlight",
         "format": " {icon} {percent}%",

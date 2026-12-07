@@ -1,8 +1,4 @@
 {
-    # ============================================================================
-    # Audio module configuration
-    # Displays volume, mute state, and source selection for audio devices.
-    # ============================================================================
     "wireplumber": {
         "format": "{icon} {volume}%",
         "format-muted": "󰝟",
@@ -19,9 +15,31 @@
         "format-muted": "",
         "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle",
         "scroll-step": 5,
-        "on-click": "pavucontrol",
+        "on-click": "pwvucontrol",
     },
-
+    "pulseaudio": {
+      // "scroll-step": 1, // %, can be a float
+      "format": "{volume}% {icon} {format_source}",
+      "format-bluetooth": "{volume}% {icon} {format_source}",
+      "format-bluetooth-muted": " {icon} {format_source}",
+      "format-muted": " {format_source}",
+      "format-source": "{volume}% ",
+      "format-source-muted": "",
+      "format-icons": {
+        "headphone": "",
+        "hands-free": "",
+        "headset": "",
+        "phone": "",
+        "portable": "",
+        "car": "",
+        "default": [
+          "",
+          "",
+          " "
+        ]
+      },
+      "on-click": "pwvucontrol",
+    },
     "pulseaudio#source": {
         "format": "{icon} {volume}%",
         "format-muted": "󰝟",

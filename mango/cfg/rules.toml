@@ -15,27 +15,31 @@ id = 3
 layout_name = "scroller"
 
 [[rule.window_rule]]
-app_id = "dev.zed.Zed"
-scroller_proportion = 0.99
+app_id = "app.liten.Gram"
+scroller_proportion = 1.0
 
 [[rule.window_rule]]
 app_id = "com.rtosta.zapzap"
-scroller_proportion = 0.99
+scroller_proportion = 1.0
 
 [[rule.window_rule]]
 app_id = "helium"
-scroller_proportion = 0.99
+scroller_proportion = 1.0
 
 [[rule.window_rule]]
 app_id = "signal"
-scroller_proportion = 0.99
+scroller_proportion = 1.0
 
 [[rule.window_rule]]
 app_id = "vesktop"
-scroller_proportion = 0.99
+scroller_proportion = 1.0
 
 [[rule.window_rule]]
 app_id = "com.saivert.pwvucontrol"
+is_floating = 1
+
+[[rule.window_rule]]
+app_id = "blueman-manager"
 is_floating = 1
 
 [[rule.window_rule]]
@@ -49,8 +53,14 @@ no_animation = 1
 [[rule.layer_rule]]
 animation_type_open = "slide"
 no_shadow = true
-layer_name = "rofi"
+layer_name = "fuzzel"
 
 [[rule.layer_rule]]
-layer_name = "swaync"
-shield_when_capture = true
+no_shadow = true
+layer_name = "notifications"
+
+[[rule.layer_rule]]
+layer_name = "waybar"
+no_blur = true
+no_shadow = true
+no_animation = true

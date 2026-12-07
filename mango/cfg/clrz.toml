@@ -1,14 +1,15 @@
-# ============================================================================
-# Mango dotfiles config — colors
-# ============================================================================
+## Base16 Everforest Dark Hard theme
+## by Sainnhe Park (https://github.com/sainnhe)
 
 border_px = 1
-border_color = "0x5d5b40ff"
-focus_color = "0x5d5b40ff"
-urgent_color = "0xe261acff"
-maximized_screen_color = "0x64c4a9ff"
-scratchpad_color = "0x757250ff"
-global_color = "0x26251aff"
-overlay_color = "0x26251aff"
-root_color = "0x26251aff"
-drop_color = "0x5d5b40ff"
+border_color = 0x414b50ff
+focus_color = 0x414b50ff
+urgent_color = 0xe67e80ff
+
+maximized_screen_color = 0x7fbbb3ff
+scratchpad_color = 0x859289ff
+global_color = 0x272e33ff
+overlay_color = 0x272e33ff
+
+root_color = 0x272e33ff
+drop_color = 0x414b50ff

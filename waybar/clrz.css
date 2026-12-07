@@ -1,23 +1,22 @@
 /*
-Base16 Kanagawa theme
-by Originally by rebelot(https://github.com/rebelot), ported by montdor (https://github.com/montdor)
+Base16 Everforest Dark Hard theme
+by Sainnhe Park (https://github.com/sainnhe)
 */
 
-@define-color background #1F1F28;
-@define-color black #2A2A37;
-@define-color gray #223249;
-@define-color disabled #727169;
-@define-color dimmed #C8C093;
-@define-color foreground #DCD7BA;
-@define-color foreground-light #938AA9;
-@define-color white #363646;
+@define-color background #272e33;
+@define-color black #2e383c;
+@define-color gray #414b50;
+@define-color disabled #859289;
+@define-color dimmed #9da9a0;
+@define-color foreground #d3c6aa;
+@define-color foreground-light #edeada;
+@define-color white #fffbef;
 
-@define-color red #C34043;
-@define-color orange #FFA066;
-@define-color yellow #DCA561;
-@define-color green #98BB6C;
-@define-color cyan #7FB4CA;
-@define-color blue #7E9CD8;
-@define-color purple #957FB8;
-@define-color brown #D27E99;
-
+@define-color red #e67e80;
+@define-color orange #e69875;
+@define-color yellow #dbbc7f;
+@define-color green #a7c080;
+@define-color cyan #83c092;
+@define-color blue #7fbbb3;
+@define-color purple #d699b6;
+@define-color brown #9da9a0;

@@ -1,47 +1,30 @@
+// -*- mode: jsonc -*-
 {
-    # ============================================================================
-    # Waybar main configuration
-    # Controls the system monitor bar: position, modules, spacing, and reload behavior.
-    # ============================================================================
-    "layer": "top",
-    "position": "top",
-    "spacing": 0,
-    "reload_style_on_change": true,
-    "modules-left": ["clock"],
-    "modules-center": ["mango/workspaces"],
-    "modules-right": [
-        "wireplumber",
-        "network",
-        "battery",
-        "custom/notification",
-    ],
-    "include": [
-        "~/.config/waybar/modules/mango.jsonc",
-        "~/.config/waybar/modules/audio.jsonc",
-        "~/.config/waybar/modules/system.jsonc",
-        "~/.config/waybar/modules/network.jsonc",
-        "~/.config/waybar/modules/battery.jsonc",
-        "~/.config/waybar/modules/time.jsonc",
-    ],
+  "layer": "top", // Waybar at top layer
+  "spacing": 0, // Gaps between modules (4px)
+  "reload_style_on_change": true,
+  "modules-left": [
+    "mango/workspaces",
+    "mango/layout#plain",
+  ],
+  "modules-center": [
+    "clock#plain"
+  ],
+  "modules-right": [
+    "pulseaudio",
+    "network#ssid",
+    "backlight",
+    "battery#horizontal",
+    "bluetooth",
+  ],
 
-    "custom/notification": {
-        "tooltip": false,
-        "format": "{icon}",
-        "format-icons": {
-            "notification": "󱅫",
-            "none": "󰂜",
-            "dnd-notification": "󰂠",
-            "dnd-none": "󰪓",
-            "inhibited-notification": "󰂛",
-            "inhibited-none": "󰪑",
-            "dnd-inhibited-notification": "󰂛",
-            "dnd-inhibited-none": "󰪑",
-        },
-        "return-type": "json",
-        "exec-if": "which swaync-client",
-        "exec": "swaync-client -swb",
-        "on-click": "sleep 0.1 && swaync-client -t -sw",
-        "on-click-right": "sleep 0.1 && swaync-client -d -sw",
-        "escape": true,
-    },
+  "include": [
+      "~/.config/waybar/modules/audio.jsonc",
+      "~/.config/waybar/modules/backlight.jsonc",
+      "~/.config/waybar/modules/bluetooth.jsonc",
+      "~/.config/waybar/modules/mango.jsonc",
+      "~/.config/waybar/modules/network.jsonc",
+      "~/.config/waybar/modules/power.jsonc",
+      "~/.config/waybar/modules/time.jsonc",
+  ],
 }

@@ -3,61 +3,61 @@
 # ============================================================================
 
 [bind.default]
-
 # ----------------------------------------------------------------------------
 # Terminal / application launchers
 # ----------------------------------------------------------------------------
-"SUPER+Return"       = "spawn,kitty"                      # default terminal
-"SUPER+SHIFT+Return" = "spawn,alacritty"                  # alternate terminal
-"SUPER+P"            = "spawn,rofi -show drun"            # application launcher
-"SUPER+CTRL+B"       = "spawn,helium-browser"             # browser
-"SUPER+CTRL+P"       = "spawn,floorp --private-window"    # private browser window
-"SUPER+CTRL+E"       = "spawn,zeditor"                    # editor
-"SUPER+CTRL+F"       = "spawn,thunar"                     # file manager
+"SUPER+Return" = "spawn,foot"  # default terminal
+"SUPER+P" = "spawn,fuzzel"  # application launcher
+"SUPER+CTRL+B" = "spawn,helium-browser"  # browser
+"SUPER+CTRL+P" = "spawn,helium-browser --incognito"  # private browser window
+"SUPER+CTRL+E" = "spawn,gram"  # editor
+"SUPER+CTRL+F" = "spawn,thunar"  # file manager
 
 # ----------------------------------------------------------------------------
 # Session / UI controls
 # ----------------------------------------------------------------------------
-"SUPER+B"       = "spawn,~/.config/waybar/scripts/toggle.sh"  # toggle Waybar
-"SUPER+L"       = "spawn,swaylock"                            # lock screen
-"SUPER+Q"       = "spawn,~/.config/rofi/powermenu.sh"         # power menu
-"SUPER+SHIFT+Q" = "quit"                                      # quit MangoWM
+"SUPER+B" = "spawn,~/.config/waybar/scripts/toggle.sh"  # toggle waybar
+"SUPER+L" = "spawn,swaylock"  # lock screen
+"SUPER+Q" = "spawn,~/.config/fuzzel/powermenu.sh"  # power menu
+"SUPER+W" = "spawn,~/.config/fuzzel/mango.sh"  # window switcher
+"SUPER+SHIFT+Q" = "quit"  # quit MangoWM
 
 # ----------------------------------------------------------------------------
 # Window actions
 # ----------------------------------------------------------------------------
-"SUPER+O" = "toggleoverview"        # toggle overview
-"SUPER+V" = "togglefloating"        # toggle floating
+"SUPER+V" = "togglefloating"  # toggle floating
 "SUPER+F" = "togglemaximizescreen"  # toggle maximize
-"SUPER+X" = "killclient"            # close focused window
+"SUPER+X" = "killclient"  # close focused window
 
 # ----------------------------------------------------------------------------
 # Focus / navigation
 # ----------------------------------------------------------------------------
-"SUPER+Left"      = "focusdir,left"
-"SUPER+Right"     = "focusdir,right"
-"SUPER+Up"        = "focusdir,up"
-"SUPER+Down"      = "focusdir,down"
-"ALT+Tab"         = "focusstack,next"
-"ALT+SHIFT+Tab"   = "focusstack,prev"
+"SUPER+Left" = "focusdir,left"
+"SUPER+Right" = "focusdir,right"
+"SUPER+Up" = "focusdir,up"
+"SUPER+Down" = "focusdir,down"
+"ALT+Tab" = "focusstack,next"
+"ALT+SHIFT+Tab" = "focusstack,prev"
 
 # ----------------------------------------------------------------------------
 # Move / swap windows
 # ----------------------------------------------------------------------------
-"SUPER+SHIFT+Left"  = "exchange_client,left"
+"SUPER+SHIFT+Left" = "exchange_client,left"
 "SUPER+SHIFT+Right" = "exchange_client,right"
-"SUPER+SHIFT+Up"    = "exchange_client,up"
-"SUPER+SHIFT+Down"  = "exchange_client,down"
+"SUPER+SHIFT+Up" = "exchange_client,up"
+"SUPER+SHIFT+Down" = "exchange_client,down"
 
 # ----------------------------------------------------------------------------
 # Layout / gaps / master area
 # ----------------------------------------------------------------------------
-"SUPER+R"           = "switch_proportion_preset"  # switch layout proportion preset
-"SUPER+equal"       = "incnmaster,1"              # increase master count
-"SUPER+minus"       = "incnmaster,-1"             # decrease master count
-"SUPER+ALT+equal"   = "incgaps,1"                 # increase gaps
-"SUPER+ALT+minus"   = "incgaps,-1"                # decrease gaps
-"SUPER+SHIFT+space" = "switch_layout"             # switch layout
+"SUPER+R" = "switch_proportion_preset"  # switch layout proportion preset
+"SUPER+equal" = "incnmaster,1"  # increase master count
+"SUPER+minus" = "incnmaster,-1"  # decrease master count
+"SUPER+ALT+equal" = "incgaps,1"  # increase gaps
+"SUPER+ALT+minus" = "incgaps,-1"  # decrease gaps
+"SUPER+Tab" = "switch_layout"  # switch layout
+"SUPER+bracketleft" = "scroller_stack, left"  # stack in scroller left
+"SUPER+bracketright" = "scroller_stack, right"  # stack in scroller left
 
 # ----------------------------------------------------------------------------
 # Tags / workspaces
@@ -68,17 +68,14 @@
 "SUPER+2" = "view,2,"
 "SUPER+3" = "view,3,"
 
-"SUPER+CTRL+1" = "tag,1,"
-"SUPER+CTRL+2" = "tag,2,"
-"SUPER+CTRL+3" = "tag,3,"
-
-"SUPER+Tab"       = "viewtoright"   # move to tag on the right
-"SUPER+SHIFT+Tab" = "viewtoleft"    # move to tag on the left
+"SUPER+SHIFT+1" = "tag,1,"
+"SUPER+SHIFT+2" = "tag,2,"
+"SUPER+SHIFT+3" = "tag,3,"
 
 # ----------------------------------------------------------------------------
 # Brightness controls
 # ----------------------------------------------------------------------------
-"XF86MonBrightnessUp"   = "spawn,brightnessctl set 5%+"
+"XF86MonBrightnessUp" = "spawn,brightnessctl set 5%+"
 "XF86MonBrightnessDown" = "spawn,brightnessctl set 5%-"
 
 # ----------------------------------------------------------------------------
@@ -86,17 +83,23 @@
 # ----------------------------------------------------------------------------
 "XF86AudioRaiseVolume" = "spawn,wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.05+"
 "XF86AudioLowerVolume" = "spawn,wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.05-"
-"XF86AudioMute"        = "spawn,wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
-"XF86AudioPlay"        = "spawn,playerctl play-pause"
-"XF86AudioNext"        = "spawn,playerctl next"
-"XF86AudioPrev"        = "spawn,playerctl previous"
+"XF86AudioMute" = "spawn,wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+"XF86AudioPlay" = "spawn,playerctl play-pause"
+"XF86AudioNext" = "spawn,playerctl next"
+"XF86AudioPrev" = "spawn,playerctl previous"
 
 # ----------------------------------------------------------------------------
 # Screenshots
 # ----------------------------------------------------------------------------
-"Print"       = "spawn,~/.config/mango/scripts/screenshot.sh screen"
+"Print" = "spawn,~/.config/mango/scripts/screenshot.sh screen"
 "SUPER+Print" = "spawn,~/.config/mango/scripts/screenshot.sh window"
-"CTRL+Print"  = "spawn,~/.config/mango/scripts/screenshot.sh region"
+"CTRL+Print" = "spawn,~/.config/mango/scripts/screenshot.sh region"
+
+[bind.default.conflict]
+"SUPER+O" = [
+  "spawn,~/.config/waybar/scripts/toggle.sh",
+  "toggleoverview,1",
+]
 
 # ----------------------------------------------------------------------------
 # Mouse Bindings & Gestures

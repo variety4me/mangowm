@@ -18,13 +18,17 @@
     },
     "mango/layout": {
         "format": "{}",
-        "format-S": "SCROLL",
-        "format-VS": "VERT SCROLL",
-        "format-T": "TILE"
-        // "format": "{}",
-        // "format-S": "Scroller",
-        // "format-VS": "Vertical",
-        // "format-T": "Tile",
+        "format-S": "󱤨 ",
+        "format-VS": "󱤩",
+        "format-T": "",
+        "on-click": "mmsg dispatch switch_layout"
+    },
+    "mango/layout#plain": {
+        "format": "{}",
+        "format-S": "SCROLLER",
+        "format-VS": "VSCROLLER",
+        "format-T": "TILE",
+        "on-click": "mmsg dispatch switch_layout"
     },
     "mango/language": {
         "format": "{short}",

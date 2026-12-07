@@ -2,28 +2,28 @@
 # Mango dotfiles config — layout extras & shadows/blur
 # ============================================================================
 
-focused_opacity = 1.0
-unfocused_opacity = 1.0
-border_radius = 0
+focused_opacity = 1
+unfocused_opacity = 1
+border_radius = 2
 
-gap_inner_horizontal = 8
-gap_inner_vertical = 8
-gap_outer_horizontal = 8
-gap_outer_vertical = 8
+gap_inner_horizontal = 2
+gap_inner_vertical = 2
+gap_outer_horizontal = 2
+gap_outer_vertical = 2
 
-# Scroller
+circle_layout = ["scroller", "vertical_scroller", "tile"]
+
 scroller_default_proportion = 0.5
 scroller_structs = 2
-scroller_default_proportion_single = 0.99
-scroller_ignore_proportion_single = false
+scroller_default_proportion_single = 0.5
+scroller_ignore_proportion_single = true
 scroller_focus_center = false
 scroller_prefer_center = false
 scroller_prefer_overspread = false
 edge_scroller_pointer_focus = false
 edge_scroller_focus_allow_speed = 0
-scroller_proportion_preset = [0.5, 0.99]
+scroller_proportion_preset = [0.5, 1.0]
 
-# Tile
 new_is_master = 0
 default_master_factor = 0.55
 default_master_count = 1
@@ -31,7 +31,7 @@ default_master_count = 1
 tag_num = 3
 smart_gaps = 0
 
-shadows = 1
+shadows = 0
 layer_shadows = 1
 shadows_position_x = -20
 shadows_position_y = -15
