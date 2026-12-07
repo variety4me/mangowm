@@ -1,8 +1,8 @@
 # MangoWM Config
 
-Dotfiles for MangoWM, Waybar, and Kitty.
+Dotfiles for MangoWM, Waybar, Foot, Fuzzel, and Fnott.
 
-![Screenshot](showcase/image.png)
+![Screenshot](showcase/images/1.png)
 
 ## Project Structure
 
@@ -35,6 +35,7 @@ waybar/
 │   ├── network.jsonc       # Network status
 │   ├── power.jsonc         # Power management
 │   ├── time.jsonc          # Clock display
+│   ├── system.jsonc        # CPU/RAM/disk module (not used)
 │   └── tray.jsonc          # Tray icon (not used)
 fnott/
 │   └── fnott.ini           # Fnott (notification) configuration
@@ -58,11 +59,29 @@ Fuzzel is a launcher like dmenu or rofi. Both config and theme files along with 
 Fnott is a notification app like dunst/mako. Config file is in `fnott/`.
 Wallpapers can be found in the wallpapers folder. Used in the screenshots is `wallpapers/nature/mojave_minimal.png`
 
+## Dependencies
+
+The core tools these configs are for:
+
+- `mangowm` — the window manager itself
+- `waybar`, `foot`, `fuzzel`, `fnott`
+
+Runtime tools used by the scripts and keybindings (without them some shortcuts and scripts will fail):
+
+- `grim`, `slurp` — screenshots (`mango/scripts/screenshot.sh`)
+- `ffmpeg`, `jq` — region crop and JSON parsing in screenshot.sh
+- `notify-send` (libnotify) — screenshot notification (delivered by fnott)
+- `mmsg` — MangoWM message helper, used by keybindings and scripts
+- `swaylock`, `swayidle` — locking and idle handling (`SUPER+L`, startup exec list)
+- `waypaper` — wallpaper restore on startup
+- `playerctl`, `wpctl`, `brightnessctl` — media, volume, and brightness keys
+- `polkit-gnome` — authentication agent started on login
+
 ## Usage
 
 Copy the files into your XDG directories:
 
-- `mango/` → `~/.config/mangowm/`
+- `mango/` → `~/.config/mango/`
 - `waybar/` → `~/.config/waybar/`
 - `foot/` → `~/.config/foot/`
 - `fuzzel/` → `~/.config/fuzzel/`

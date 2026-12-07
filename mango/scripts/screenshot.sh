@@ -17,7 +17,7 @@ _output_file() {
 
 _notify() {
     local file="$1"
-    mako -t 1000 "Screenshot saved" "$(basename "$file")"
+    notify-send "Screenshot saved" "$(basename "$file")"
 }
 
 _focused_output() {

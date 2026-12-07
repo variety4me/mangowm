@@ -57,7 +57,7 @@
 "SUPER+ALT+minus" = "incgaps,-1"  # decrease gaps
 "SUPER+Tab" = "switch_layout"  # switch layout
 "SUPER+bracketleft" = "scroller_stack, left"  # stack in scroller left
-"SUPER+bracketright" = "scroller_stack, right"  # stack in scroller left
+"SUPER+bracketright" = "scroller_stack, right"  # stack in scroller right
 
 # ----------------------------------------------------------------------------
 # Tags / workspaces
